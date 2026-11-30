@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "d1bac3109b0b7162",
+      "topicFingerprint": "f467e750e5a2e254",
+      "contentType": "news",
+      "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
+      "articleTitle": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
+      "source": "Polygon",
+      "coveredAt": 1796061356510
+    },
+    {
+      "fingerprint": "1d540ce74d2b9b37",
+      "topicFingerprint": "444c4fe889062c2e",
+      "contentType": "news",
+      "title": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
+      "articleTitle": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
+      "source": "Fallout Hub",
+      "coveredAt": 1796061356510
+    },
+    {
       "fingerprint": "5888a2b363989ae6",
       "topicFingerprint": "3ffd22ee8343c0f7",
       "contentType": "news",
@@ -107,42 +125,6 @@
       "articleTitle": "The AI Fallout Behind Big Walk: IGF Debates and Disclosure",
       "source": "Fallout Hub",
       "coveredAt": 1794403591744
-    },
-    {
-      "fingerprint": "07271636fb7706ac",
-      "topicFingerprint": "23a8740b4cc124e2",
-      "contentType": "news",
-      "title": "God of War Laufey Slips From February 16 to May 20, 2027, Leaving a Q1 Window Crowded by the GTA VI Fallout",
-      "articleTitle": "God of War Laufey Delayed to May 2027 to Avoid Q1 Release Chaos",
-      "source": "Wccftech",
-      "coveredAt": 1793886333689
-    },
-    {
-      "fingerprint": "637f45192a41c9ec",
-      "topicFingerprint": "4215b97748b3cf41",
-      "contentType": "news",
-      "title": "God of War Laufey Delayed to May 2027 to Avoid Q1 Release Chaos",
-      "articleTitle": "God of War Laufey Delayed to May 2027 to Avoid Q1 Release Chaos",
-      "source": "Fallout Hub",
-      "coveredAt": 1793886333689
-    },
-    {
-      "fingerprint": "3009b52e98019864",
-      "topicFingerprint": "73ace88b1aabcb97",
-      "contentType": "news",
-      "title": "Delve into \"a deep underground facility full of secrets and horrors\" in the latest Fallout 4 quest mod from the Commonwealth Story Expansion Project",
-      "articleTitle": "Fallout 4 Mod Under The Stars Adds an Alien Bunker to the Glowing Sea",
-      "source": "Rock Paper Shotgun",
-      "coveredAt": 1793629566653
-    },
-    {
-      "fingerprint": "69c60468012f7772",
-      "topicFingerprint": "df056645b51d5d92",
-      "contentType": "news",
-      "title": "Fallout 4 Mod Under The Stars Adds an Alien Bunker to the Glowing Sea",
-      "articleTitle": "Fallout 4 Mod Under The Stars Adds an Alien Bunker to the Glowing Sea",
-      "source": "Fallout Hub",
-      "coveredAt": 1793629566653
     }
   ]
 }
