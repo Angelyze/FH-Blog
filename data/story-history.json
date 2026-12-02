@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "5fbc6090a5d81c30",
+      "topicFingerprint": "d7122c5a5be9d9eb",
+      "contentType": "news",
+      "title": "Fallout 76: World Pets Release Notes",
+      "articleTitle": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
+      "source": "Steam — Fallout 76",
+      "coveredAt": 1796172374437
+    },
+    {
+      "fingerprint": "f9907b96ae17bda2",
+      "topicFingerprint": "f6b965082786ab90",
+      "contentType": "news",
+      "title": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
+      "articleTitle": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
+      "source": "Fallout Hub",
+      "coveredAt": 1796172374437
+    },
+    {
       "fingerprint": "d1bac3109b0b7162",
       "topicFingerprint": "f467e750e5a2e254",
       "contentType": "news",

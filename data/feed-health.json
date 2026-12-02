@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:52:29.880Z",
+  "updatedAt": "2026-12-02T00:45:33.743Z",
   "sources": {
     "Reddit — Custom Fallout Feed": {
       "successStreak": 0,
@@ -10,92 +10,92 @@
       "lastItemCount": 0
     },
     "IGN": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "VGC": {
-      "successStreak": 102,
+      "successStreak": 103,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": 1787639433460,
       "lastError": null,
       "lastItemCount": 0
     },
     "GamesRadar": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Eurogamer": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "GameSpot": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Polygon": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
-      "lastItemCount": 1
+      "lastItemCount": 0
     },
     "The Verge": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Steam — Fallout 76": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 4
     },
     "Steam — Fallout 4": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 4
     },
     "Steam — New Vegas": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 4
     },
     "Xbox Wire": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
-      "lastItemCount": 0
+      "lastItemCount": 1
     },
     "Bethesda — YouTube": {
       "successStreak": 0,
@@ -106,33 +106,33 @@
       "lastItemCount": 0
     },
     "Amazon Newsroom": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Kotaku": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Rock Paper Shotgun": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "PC Gamer": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
@@ -146,65 +146,65 @@
       "lastItemCount": 0
     },
     "Shacknews": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "DualShockers": {
-      "successStreak": 27,
+      "successStreak": 28,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": 1793711902571,
       "lastError": null,
       "lastItemCount": 0
     },
     "PlayStation Blog": {
-      "successStreak": 156,
+      "successStreak": 157,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": 1784188679148,
       "lastError": null,
       "lastItemCount": 0
     },
     "Aftermath": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "GamesIndustry": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "The Gamer": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Insider Gaming": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
     },
     "Wccftech": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
@@ -226,25 +226,25 @@
       "lastItemCount": 0
     },
     "Steam Community — Fallout 76": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 4
     },
     "Steam Community — Fallout 4": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 4
     },
     "Steam Community — New Vegas": {
-      "successStreak": 161,
+      "successStreak": 162,
       "failureStreak": 0,
-      "lastSuccessAt": 1796061149868,
+      "lastSuccessAt": 1796172333722,
       "lastErrorAt": null,
       "lastError": null,
       "lastItemCount": 0
