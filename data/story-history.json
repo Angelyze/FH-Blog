@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "f67eba99486bb4cd",
+      "topicFingerprint": "c8eb9b0caaf45774",
+      "contentType": "news",
+      "title": "Fallout 76 Gets Long-Awaited World Pets in New Update",
+      "articleTitle": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
+      "source": "DualShockers",
+      "coveredAt": 1796277434235
+    },
+    {
+      "fingerprint": "9007fd9357c58976",
+      "topicFingerprint": "c1ee4ede074644f0",
+      "contentType": "news",
+      "title": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
+      "articleTitle": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
+      "source": "Fallout Hub",
+      "coveredAt": 1796277434235
+    },
+    {
       "fingerprint": "5fbc6090a5d81c30",
       "topicFingerprint": "d7122c5a5be9d9eb",
       "contentType": "news",
@@ -125,24 +143,6 @@
       "articleTitle": "Vault Boy and Dogmeat Dachs Are Crossing Over into Candy Crush",
       "source": "Fallout Hub",
       "coveredAt": 1794577452842
-    },
-    {
-      "fingerprint": "55a8d769e61c5805",
-      "topicFingerprint": "421320ec6708d274",
-      "contentType": "news",
-      "title": "A Big Talk About Big Walk’s AI Fallout",
-      "articleTitle": "The AI Fallout Behind Big Walk: IGF Debates and Disclosure",
-      "source": "Kotaku",
-      "coveredAt": 1794403591744
-    },
-    {
-      "fingerprint": "178a0637c0640bde",
-      "topicFingerprint": "beefcae304de115f",
-      "contentType": "news",
-      "title": "The AI Fallout Behind Big Walk: IGF Debates and Disclosure",
-      "articleTitle": "The AI Fallout Behind Big Walk: IGF Debates and Disclosure",
-      "source": "Fallout Hub",
-      "coveredAt": 1794403591744
     }
   ]
 }
