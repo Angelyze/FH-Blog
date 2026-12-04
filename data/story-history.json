@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "665ed5be8c44128a",
+      "topicFingerprint": "37717984ee9a0514",
+      "contentType": "news",
+      "title": "Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Descenders Next, Rubber Bandits and More",
+      "articleTitle": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
+      "source": "Xbox Wire",
+      "coveredAt": 1796366539258
+    },
+    {
+      "fingerprint": "e1740de8a5c865c7",
+      "topicFingerprint": "559fb9fd62d8a967",
+      "contentType": "news",
+      "title": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
+      "articleTitle": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
+      "source": "Fallout Hub",
+      "coveredAt": 1796366539258
+    },
+    {
       "fingerprint": "f67eba99486bb4cd",
       "topicFingerprint": "c8eb9b0caaf45774",
       "contentType": "news",
