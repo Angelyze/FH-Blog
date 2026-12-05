@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "f40a09bbbde4461e",
+      "topicFingerprint": "7e899a3be506c9af",
+      "contentType": "news",
+      "title": "Next Week on XBOX: New Games for December 7 to 11",
+      "articleTitle": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
+      "source": "Xbox Wire",
+      "coveredAt": 1796482687245
+    },
+    {
+      "fingerprint": "7754c9521bf89065",
+      "topicFingerprint": "1235419c6098dd28",
+      "contentType": "news",
+      "title": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
+      "articleTitle": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
+      "source": "Fallout Hub",
+      "coveredAt": 1796482687245
+    },
+    {
       "fingerprint": "665ed5be8c44128a",
       "topicFingerprint": "37717984ee9a0514",
       "contentType": "news",
@@ -143,24 +161,6 @@
       "articleTitle": "Modders Bring Path Tracing to Fallout 4 via RTX Remix",
       "source": "Fallout Hub",
       "coveredAt": 1794839223203
-    },
-    {
-      "fingerprint": "3c93320e7495ba33",
-      "topicFingerprint": "77b6ba0c47dfe4f4",
-      "contentType": "news",
-      "title": "Candy Crush Saga Gives Halo, Fallout, Forza and More a Sweet Makeover for XBOX’s 25th",
-      "articleTitle": "Vault Boy and Dogmeat Dachs Are Crossing Over into Candy Crush",
-      "source": "Xbox Wire",
-      "coveredAt": 1794577452842
-    },
-    {
-      "fingerprint": "bbc0a1dfd47cc81f",
-      "topicFingerprint": "93b8e890886822ff",
-      "contentType": "news",
-      "title": "Vault Boy and Dogmeat Dachs Are Crossing Over into Candy Crush",
-      "articleTitle": "Vault Boy and Dogmeat Dachs Are Crossing Over into Candy Crush",
-      "source": "Fallout Hub",
-      "coveredAt": 1794577452842
     }
   ]
 }
