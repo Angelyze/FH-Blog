@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "1de750b6dcc2f0e8",
+      "topicFingerprint": "81b5e98e09d4277f",
+      "contentType": "news",
+      "title": "Upcoming Update Announcement",
+      "articleTitle": "Bethesda Details Fallout 76 Patch Landing Next Week",
+      "source": "Steam — Fallout 76",
+      "coveredAt": 1796569268229
+    },
+    {
+      "fingerprint": "1d242de03f911d3d",
+      "topicFingerprint": "49b7b573ed70c429",
+      "contentType": "news",
+      "title": "Bethesda Details Fallout 76 Patch Landing Next Week",
+      "articleTitle": "Bethesda Details Fallout 76 Patch Landing Next Week",
+      "source": "Fallout Hub",
+      "coveredAt": 1796569268229
+    },
+    {
       "fingerprint": "f40a09bbbde4461e",
       "topicFingerprint": "7e899a3be506c9af",
       "contentType": "news",
