@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "d1817ae33599c276",
+      "topicFingerprint": "777362caa83d9b55",
+      "contentType": "news",
+      "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+      "articleTitle": "Prime Video Drops Trailer for $1M Fallout Reality Show",
+      "source": "GameSpot",
+      "coveredAt": 1796845579353
+    },
+    {
+      "fingerprint": "c525977f8ce25a45",
+      "topicFingerprint": "195a82f89c889469",
+      "contentType": "news",
+      "title": "Prime Video Drops Trailer for $1M Fallout Reality Show",
+      "articleTitle": "Prime Video Drops Trailer for $1M Fallout Reality Show",
+      "source": "Fallout Hub",
+      "coveredAt": 1796845579353
+    },
+    {
       "fingerprint": "73d100a76ed90a1d",
       "topicFingerprint": "feadbbb82e33d5eb",
       "contentType": "news",
@@ -179,24 +197,6 @@
       "articleTitle": "Both Fallout TV Series 4K SteelBooks Drop to $30 for Black Friday",
       "source": "Fallout Hub",
       "coveredAt": 1795101028920
-    },
-    {
-      "fingerprint": "70e0c8eabab9d280",
-      "topicFingerprint": "2566a7c5ce3c5fc0",
-      "contentType": "news",
-      "title": "World of Fallout Exhibit at the Las Vegas Atomic Museum Expands &#8211; and It’s Full of Easter Eggs for Fans",
-      "articleTitle": "The World of Fallout Exhibit Just Doubled in Size in Las Vegas",
-      "source": "Xbox Wire",
-      "coveredAt": 1795013601758
-    },
-    {
-      "fingerprint": "f2617c46f807d32d",
-      "topicFingerprint": "90939140d68938df",
-      "contentType": "news",
-      "title": "The World of Fallout Exhibit Just Doubled in Size in Las Vegas",
-      "articleTitle": "The World of Fallout Exhibit Just Doubled in Size in Las Vegas",
-      "source": "Fallout Hub",
-      "coveredAt": 1795013601758
     }
   ]
 }
