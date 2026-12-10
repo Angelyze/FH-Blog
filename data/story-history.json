@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "c9d12ee1f75d8de0",
+      "topicFingerprint": "58f6d8c808a0e9cb",
+      "contentType": "news",
+      "title": "Fallout Shelter: The Experiment Trailer",
+      "articleTitle": "Fallout Shelter: The Experiment Heads to Prime This January",
+      "source": "Steam — Fallout 76",
+      "coveredAt": 1796938848172
+    },
+    {
+      "fingerprint": "d5bc0c568930dec7",
+      "topicFingerprint": "0ee9cb01a49b061a",
+      "contentType": "news",
+      "title": "Fallout Shelter: The Experiment Heads to Prime This January",
+      "articleTitle": "Fallout Shelter: The Experiment Heads to Prime This January",
+      "source": "Fallout Hub",
+      "coveredAt": 1796938848172
+    },
+    {
       "fingerprint": "d1817ae33599c276",
       "topicFingerprint": "777362caa83d9b55",
       "contentType": "news",
@@ -179,24 +197,6 @@
       "articleTitle": "AriZona's Fallout Iced Teas Hit Black Friday Sale with New Flavor",
       "source": "Fallout Hub",
       "coveredAt": 1795269713793
-    },
-    {
-      "fingerprint": "bf357603caf5d4df",
-      "topicFingerprint": "ad12bcb141e579e7",
-      "contentType": "news",
-      "title": "Get Both Prime Video's Fallout 4K SteelBooks for Only $30 Each During Amazon's Black Friday Sale",
-      "articleTitle": "Both Fallout TV Series 4K SteelBooks Drop to $30 for Black Friday",
-      "source": "IGN",
-      "coveredAt": 1795101028920
-    },
-    {
-      "fingerprint": "e3e288578e5efa03",
-      "topicFingerprint": "04a52f2b0c10961e",
-      "contentType": "news",
-      "title": "Both Fallout TV Series 4K SteelBooks Drop to $30 for Black Friday",
-      "articleTitle": "Both Fallout TV Series 4K SteelBooks Drop to $30 for Black Friday",
-      "source": "Fallout Hub",
-      "coveredAt": 1795101028920
     }
   ]
 }
