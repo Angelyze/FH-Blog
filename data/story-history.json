@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "494fdc94c7c360f4",
+      "topicFingerprint": "658333dea4836144",
+      "contentType": "news",
+      "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+      "articleTitle": "Fallout Season 3 Is Official for Summer 2027 (and Xbox Brought News)",
+      "source": "Xbox Wire",
+      "coveredAt": 1797028909434
+    },
+    {
+      "fingerprint": "9fa3bf4a28aca3fc",
+      "topicFingerprint": "be7fb1d2bb69061b",
+      "contentType": "news",
+      "title": "Fallout Season 3 Is Official for Summer 2027 (and Xbox Brought News)",
+      "articleTitle": "Fallout Season 3 Is Official for Summer 2027 (and Xbox Brought News)",
+      "source": "Fallout Hub",
+      "coveredAt": 1797028909434
+    },
+    {
       "fingerprint": "c9d12ee1f75d8de0",
       "topicFingerprint": "58f6d8c808a0e9cb",
       "contentType": "news",
