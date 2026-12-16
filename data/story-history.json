@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "e9875bdfd414cafa",
+      "topicFingerprint": "0261d45fef0486d3",
+      "contentType": "news",
+      "title": "How to Build an XBOX Controller With XBOX Design Lab",
+      "articleTitle": "Xbox Design Lab Breakdown: Customizing Standard and Elite Series 2",
+      "source": "Xbox Wire",
+      "coveredAt": 1797438926634
+    },
+    {
+      "fingerprint": "03c89aa2d7176192",
+      "topicFingerprint": "73b0f0f090b06ab2",
+      "contentType": "news",
+      "title": "Xbox Design Lab Breakdown: Customizing Standard and Elite Series 2",
+      "articleTitle": "Xbox Design Lab Breakdown: Customizing Standard and Elite Series 2",
+      "source": "Fallout Hub",
+      "coveredAt": 1797438926634
+    },
+    {
       "fingerprint": "c3697e2b748ec9fb",
       "topicFingerprint": "ee4202907017b80f",
       "contentType": "news",
