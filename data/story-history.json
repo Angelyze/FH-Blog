@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "1ad8864de4d228f7",
+      "topicFingerprint": "924c15bab136a9fd",
+      "contentType": "news",
+      "title": "Simple Tools, Impossible Creations",
+      "articleTitle": "Xbox Spotlights How Fan Creations Redefine Games Like Fallout 4",
+      "source": "Xbox Wire",
+      "coveredAt": 1798030634761
+    },
+    {
+      "fingerprint": "e649c75b1abbdde4",
+      "topicFingerprint": "782233e3566a8177",
+      "contentType": "news",
+      "title": "Xbox Spotlights How Fan Creations Redefine Games Like Fallout 4",
+      "articleTitle": "Xbox Spotlights How Fan Creations Redefine Games Like Fallout 4",
+      "source": "Fallout Hub",
+      "coveredAt": 1798030634761
+    },
+    {
       "fingerprint": "4cc9d2e1765bf89d",
       "topicFingerprint": "28e2e0b8c233a87a",
       "contentType": "news",
@@ -233,42 +251,6 @@
       "articleTitle": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
       "source": "Fallout Hub",
       "coveredAt": 1796277434235
-    },
-    {
-      "fingerprint": "5fbc6090a5d81c30",
-      "topicFingerprint": "d7122c5a5be9d9eb",
-      "contentType": "news",
-      "title": "Fallout 76: World Pets Release Notes",
-      "articleTitle": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
-      "source": "Steam — Fallout 76",
-      "coveredAt": 1796172374437
-    },
-    {
-      "fingerprint": "f9907b96ae17bda2",
-      "topicFingerprint": "f6b965082786ab90",
-      "contentType": "news",
-      "title": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
-      "articleTitle": "Fallout 76 World Pets Update: Deathclaw Companions & Skyline Refresh",
-      "source": "Fallout Hub",
-      "coveredAt": 1796172374437
-    },
-    {
-      "fingerprint": "d1bac3109b0b7162",
-      "topicFingerprint": "f467e750e5a2e254",
-      "contentType": "news",
-      "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
-      "articleTitle": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
-      "source": "Polygon",
-      "coveredAt": 1796061356510
-    },
-    {
-      "fingerprint": "1d540ce74d2b9b37",
-      "topicFingerprint": "444c4fe889062c2e",
-      "contentType": "news",
-      "title": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
-      "articleTitle": "ZeniMax Media Is Retiring Its Name for Bethesda Softworks",
-      "source": "Fallout Hub",
-      "coveredAt": 1796061356510
     }
   ]
 }
