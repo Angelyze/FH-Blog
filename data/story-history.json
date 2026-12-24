@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "6efcf933533ba9d5",
+      "topicFingerprint": "738037d161fc54d1",
+      "contentType": "news",
+      "title": "Ambitious Modder Seeks to Transform Fallout 3 into a Classic CRPG",
+      "articleTitle": "Someone Actually Turned Fallout 3 Into a Classic Top-Down CRPG",
+      "source": "DualShockers",
+      "coveredAt": 1798117184980
+    },
+    {
+      "fingerprint": "5e64233384e7bf1e",
+      "topicFingerprint": "7785d509cf49a195",
+      "contentType": "news",
+      "title": "Someone Actually Turned Fallout 3 Into a Classic Top-Down CRPG",
+      "articleTitle": "Someone Actually Turned Fallout 3 Into a Classic Top-Down CRPG",
+      "source": "Fallout Hub",
+      "coveredAt": 1798117184980
+    },
+    {
       "fingerprint": "1ad8864de4d228f7",
       "topicFingerprint": "924c15bab136a9fd",
       "contentType": "news",
@@ -233,24 +251,6 @@
       "articleTitle": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
       "source": "Fallout Hub",
       "coveredAt": 1796366539258
-    },
-    {
-      "fingerprint": "f67eba99486bb4cd",
-      "topicFingerprint": "c8eb9b0caaf45774",
-      "contentType": "news",
-      "title": "Fallout 76 Gets Long-Awaited World Pets in New Update",
-      "articleTitle": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
-      "source": "DualShockers",
-      "coveredAt": 1796277434235
-    },
-    {
-      "fingerprint": "9007fd9357c58976",
-      "topicFingerprint": "c1ee4ede074644f0",
-      "contentType": "news",
-      "title": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
-      "articleTitle": "Fallout 76 Finally Lets C.A.M.P. Pets Roam the Wasteland With You",
-      "source": "Fallout Hub",
-      "coveredAt": 1796277434235
     }
   ]
 }
