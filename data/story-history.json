@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "b92c39b7f33263d1",
+      "topicFingerprint": "abcab2518c6ce386",
+      "contentType": "news",
+      "title": "Fallout 4 RTX Alpha Leaves Patreon and Lands Free on GitHub, as Version 1.4.0 Brings Seasonal Foliage, Decals and a Substantial Performance Leap",
+      "articleTitle": "Fallout 4 RTX Alpha Drops on GitHub for Free With Big Upgrades",
+      "source": "Wccftech",
+      "coveredAt": 1798470749280
+    },
+    {
+      "fingerprint": "640b4f9d0dc9f2e7",
+      "topicFingerprint": "45c471a670494d10",
+      "contentType": "news",
+      "title": "Fallout 4 RTX Alpha Drops on GitHub for Free With Big Upgrades",
+      "articleTitle": "Fallout 4 RTX Alpha Drops on GitHub for Free With Big Upgrades",
+      "source": "Fallout Hub",
+      "coveredAt": 1798470749280
+    },
+    {
       "fingerprint": "6efcf933533ba9d5",
       "topicFingerprint": "738037d161fc54d1",
       "contentType": "news",
@@ -197,60 +215,6 @@
       "articleTitle": "Fallout 76 Maintenance Set for Dec 1 World Pets Update",
       "source": "Fallout Hub",
       "coveredAt": 1796666843208
-    },
-    {
-      "fingerprint": "1de750b6dcc2f0e8",
-      "topicFingerprint": "81b5e98e09d4277f",
-      "contentType": "news",
-      "title": "Upcoming Update Announcement",
-      "articleTitle": "Bethesda Details Fallout 76 Patch Landing Next Week",
-      "source": "Steam — Fallout 76",
-      "coveredAt": 1796569268229
-    },
-    {
-      "fingerprint": "1d242de03f911d3d",
-      "topicFingerprint": "49b7b573ed70c429",
-      "contentType": "news",
-      "title": "Bethesda Details Fallout 76 Patch Landing Next Week",
-      "articleTitle": "Bethesda Details Fallout 76 Patch Landing Next Week",
-      "source": "Fallout Hub",
-      "coveredAt": 1796569268229
-    },
-    {
-      "fingerprint": "f40a09bbbde4461e",
-      "topicFingerprint": "7e899a3be506c9af",
-      "contentType": "news",
-      "title": "Next Week on XBOX: New Games for December 7 to 11",
-      "articleTitle": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
-      "source": "Xbox Wire",
-      "coveredAt": 1796482687245
-    },
-    {
-      "fingerprint": "7754c9521bf89065",
-      "topicFingerprint": "1235419c6098dd28",
-      "contentType": "news",
-      "title": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
-      "articleTitle": "Path of Exile 2 Leads Xbox's December 7-11 Games Lineup",
-      "source": "Fallout Hub",
-      "coveredAt": 1796482687245
-    },
-    {
-      "fingerprint": "665ed5be8c44128a",
-      "topicFingerprint": "37717984ee9a0514",
-      "contentType": "news",
-      "title": "Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Descenders Next, Rubber Bandits and More",
-      "articleTitle": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
-      "source": "Xbox Wire",
-      "coveredAt": 1796366539258
-    },
-    {
-      "fingerprint": "e1740de8a5c865c7",
-      "topicFingerprint": "559fb9fd62d8a967",
-      "contentType": "news",
-      "title": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
-      "articleTitle": "Xbox Free Play Days Opens up Fallout 76 for Everyone This Week",
-      "source": "Fallout Hub",
-      "coveredAt": 1796366539258
     }
   ]
 }
