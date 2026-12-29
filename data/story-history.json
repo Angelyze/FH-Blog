@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "fingerprint": "4d3cf438a8da0809",
+      "topicFingerprint": "c95a2c3b6ede35b2",
+      "contentType": "news",
+      "title": "Maintenance Announcement - December 10, 2026",
+      "articleTitle": "Fallout 76 Patch Fixes Xbox 'Rainbow Face' Glitch, PS4 Menus, and",
+      "source": "Steam — Fallout 76",
+      "coveredAt": 1798553837807
+    },
+    {
+      "fingerprint": "c92554564c1d731d",
+      "topicFingerprint": "cec71046b471f870",
+      "contentType": "news",
+      "title": "Fallout 76 Patch Fixes Xbox 'Rainbow Face' Glitch, PS4 Menus, and",
+      "articleTitle": "Fallout 76 Patch Fixes Xbox 'Rainbow Face' Glitch, PS4 Menus, and",
+      "source": "Fallout Hub",
+      "coveredAt": 1798553837807
+    },
+    {
       "fingerprint": "b92c39b7f33263d1",
       "topicFingerprint": "abcab2518c6ce386",
       "contentType": "news",
@@ -197,24 +215,6 @@
       "articleTitle": "New Vegas RTX Patch 1.3.0 Boosts Performance, Teases Fallout 4 RTX",
       "source": "Fallout Hub",
       "coveredAt": 1796751123591
-    },
-    {
-      "fingerprint": "f42a6fa4e92ebe76",
-      "topicFingerprint": "3c8be687dab2fe5d",
-      "contentType": "news",
-      "title": "Maintenance Announcement - December 1, 2026",
-      "articleTitle": "Fallout 76 Maintenance Set for Dec 1 World Pets Update",
-      "source": "Steam — Fallout 76",
-      "coveredAt": 1796666843208
-    },
-    {
-      "fingerprint": "b2413d68881c11af",
-      "topicFingerprint": "4c7bac7301655749",
-      "contentType": "news",
-      "title": "Fallout 76 Maintenance Set for Dec 1 World Pets Update",
-      "articleTitle": "Fallout 76 Maintenance Set for Dec 1 World Pets Update",
-      "source": "Fallout Hub",
-      "coveredAt": 1796666843208
     }
   ]
 }
